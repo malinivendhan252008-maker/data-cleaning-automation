@@ -1,0 +1,9 @@
+Order_ID,Customer,Product,Category,Sales,Profit,Date
+1001,John,Laptop,Electronics,50000,5000,2025-01-01
+1002,Alice,Phone,Electronics,30000,3000,2025-01-02
+1003,Bob,,Furniture,20000,2000,2025-01-03
+1004,John,Laptop,Electronics,50000,5000,2025-01-01
+1005,Mary,Table,Furniture,,1500,2025-01-05
+1006,Steve,Chair,Furniture,12000,,2025-01-06
+1007,Alice,Phone,electronics,30000,3000,2025-01-02
+1008,,Tablet,Electronics,25000,2500,2025-01-08
